@@ -75,7 +75,7 @@ Quick tests, which need no models:
 .venv/bin/python -m pytest real_data_test/tests secure-rag/tests
 ```
 
-## Limits
+## Limits:
 
 - **It makes mistakes in both directions.** In the second test it let 19% of the leaks through and held 13% of the harmless files. A person has to look at the held files.
 - **Complete documents are a weak spot.** It held 53% of the files with one leaked paragraph inside, but also 28% of the clean ones. That is not clearly better than the first check.
